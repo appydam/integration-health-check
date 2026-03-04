@@ -1,0 +1,15 @@
+{
+  "name": "integration-health-check",
+  "version": "1.0.0",
+  "description": "CLI tool to check health status of Mission Control integrations",
+  "main": "index.js",
+  "bin": {
+    "integration-health-check": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["integrations", "health-check", "monitoring", "mission-control"],
+  "author": "Arpit Dhamija",
+  "license": "MIT"
+}
